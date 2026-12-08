@@ -43,3 +43,4 @@ mlflow.db
 _to_delete/
 # Test input JSONs must be tracked
 !tests/in_jsons/*.json
+_old_devcontainer_tmp/

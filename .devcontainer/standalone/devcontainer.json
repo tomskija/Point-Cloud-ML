@@ -1,6 +1,6 @@
 {
-  "name": "point-cloud-ml",
-  "dockerComposeFile": "../docker-compose.yml",
+  "name": "Point-Cloud-ML (standalone)",
+  "dockerComposeFile": "../../docker-compose.yml",
   "service": "calculator",
   "workspaceFolder": "/workspace",
   "customizations": {
